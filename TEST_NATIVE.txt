@@ -1,0 +1,9 @@
+107_Zhaoyun/skill/S1E5.xml: bỏ qua định dạng chưa hỗ trợ
+107_Zhaoyun/skill/S2E5.xml: bỏ qua định dạng chưa hỗ trợ
+107_Zhaoyun/skill/U1E9.xml: bỏ qua định dạng chưa hỗ trợ
+Hero 107 / Skin 10714
+107_Zhaoyun/skill/S1B1.xml: 1 track ×5
+107_Zhaoyun/skill/S2.xml: 1 track ×5
+107_Zhaoyun/skill/U1.xml: 1 track ×5
+Biến về: thêm 3 lớp thử nghiệm
+CRC OK. Chưa kiểm thử trong game.
